@@ -1,5 +1,9 @@
 # Île Pétille — version test
 
+> **Reprendre le projet : lire [`REPRISE.md`](REPRISE.md)** (cahier des charges, architecture, tests, déploiement, limites).
+>
+> Site : https://ile-petille.netlify.app
+
 Jeu de simulation de vie (web app iPhone / iPad, installable sur l'écran d'accueil, fonctionne hors ligne).
 Aucune dépendance, aucun build : HTML + CSS + JavaScript (modules ES). Tous les graphismes sont dessinés en SVG/CSS dans le code.
 
